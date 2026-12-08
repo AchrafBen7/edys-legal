@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>Politique de confidentialité</h1>
-  <p class="sub">Application Sporting Bruxelles · Version 2 · Dernière mise à jour : 15 novembre 2026</p>
+  <p class="sub">Application Sporting Bruxelles · Version 2 · Dernière mise à jour : 8 décembre 2026</p>
 
   <h2>1. Responsable du traitement</h2>
   <p>Le responsable du traitement est l'ASBL Sporting Bruxelles FC (numéro d'entreprise BE 0828.141.161), Rue de Ransbeek 227, 1120 Bruxelles.
@@ -36,8 +36,9 @@
     <li><strong>Vie sportive</strong> : calendriers, convocations et réponses, présences, compositions, feuilles de match (buts, cartons, remplacements), statistiques, évaluations et observations des entraîneurs et de la coordination.</li>
     <li><strong>Données de santé</strong> : statut médical et blessure (nature, remarque, date de retour prévue), motifs d'indisponibilité, échanges avec le kinésithérapeute du club et inscriptions à ses séances.</li>
     <li><strong>Photos et vidéos</strong> : photo de profil, photos de la galerie du club, vidéos de matchs et d'entraînement publiées par le staff et, si le club active l'analyse vidéo, les extraits horodatés et les annotations qui s'y rapportent.</li>
+    <li><strong>Dictée vocale</strong> : lorsqu'un entraîneur utilise la dictée pour décrire une séance, le service de reconnaissance vocale du téléphone (Google sur Android, Apple sur iOS, le navigateur sur ordinateur) convertit sa voix en texte. L'application n'enregistre aucun son : seul le texte obtenu est conservé, et l'entraîneur peut le corriger avant de l'envoyer.</li>
     <li><strong>Communications</strong> : messages d'équipe, messages avec le kinésithérapeute, annonces du club, notifications et confirmations de lecture.</li>
-    <li><strong>Paiements</strong> : cotisations (montant, statut, mode et date de paiement) et commandes de la boutique (articles, montant, statut). Les paiements par carte sont traités par Stripe : aucune donnée de carte bancaire n'est stockée dans l'application.</li>
+    <li><strong>Paiements</strong> : cotisations (montant, statut, mode et date de paiement) et commandes de la boutique (articles, montant, statut). L'application n'encaisse aucun paiement et ne traite aucune donnée de carte bancaire : elle n'enregistre que le statut communiqué par le secrétariat.</li>
     <li><strong>Lien familial</strong> : rattachement entre un compte parent et un ou plusieurs joueurs.</li>
     <li><strong>Données techniques</strong> : identifiant de l'appareil nécessaire à l'envoi des notifications.</li>
   </ul>
@@ -66,9 +67,9 @@
   <ul>
     <li><strong>ISO-BEN SRL</strong> : conception, maintenance et support de l'application.</li>
     <li><strong>Supabase</strong> : base de données, authentification et stockage des fichiers, région UE (Irlande). Les photos et vidéos sont conservées dans des espaces de stockage privés.</li>
-    <li><strong>Stripe</strong> : paiement par carte des achats de la boutique.</li>
     <li><strong>OneSignal</strong> : envoi des notifications, sans suivi publicitaire ; l'acheminement vers les téléphones passe par les services de notification d'Apple et de Google.</li>
     <li><strong>Resend</strong> : e-mails techniques, notamment la réinitialisation du mot de passe.</li>
+    <li><strong>Google</strong> et <strong>Apple</strong> : reconnaissance vocale du téléphone, uniquement pendant une dictée et pour la durée de celle-ci. L'accès au microphone est demandé à ce moment-là et peut être refusé : le formulaire reste alors utilisable à la main.</li>
     <li><strong>Cloudflare Turnstile</strong>, le cas échéant : protection anti-robot, sans suivi publicitaire.</li>
     <li><strong>Anthropic</strong> : génération d'idées d'exercices, uniquement lorsqu'un entraîneur la demande. L'application transmet les seuls paramètres de la séance souhaitée (thème, catégorie d'âge, nombre de joueurs, durée, matériel disponible), ainsi qu'une précision libre que l'entraîneur peut ajouter. <strong>Aucune donnée du dossier d'un joueur n'est transmise</strong> ; il est demandé aux entraîneurs de ne citer aucun nom dans cette précision libre. Les textes envoyés ne servent pas à entraîner de modèle.</li>
   </ul>
